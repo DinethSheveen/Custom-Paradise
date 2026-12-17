@@ -44,7 +44,7 @@ function Contact() {
                             </h3>
 
                             <p className="text-gray-600 text-sm mt-2">
-                                336 Kure Lane, Panadura 12500, Sri Lanka
+                                336/D Cooray Lane, Panadura 12500, Sri Lanka
                             </p>
                         </div>
                     </div>
@@ -69,7 +69,7 @@ function Contact() {
 
                     {/* EMAIL */}
                     <a
-                        href="mailto:example@gmail.com"
+                        href="mailto:denethibotheju21@gmail.com"
                         className="flex gap-5 items-start group"
                     >
                         <Mail className="text-[#B66B42]" />
