@@ -64,7 +64,7 @@ function Services() {
                         return (
                             <div
                                 key={service.number}
-                                className="group relative min-h-[420px] overflow-hidden"
+                                className="group relative min-h-105 overflow-hidden"
                             >
                                 {/* BACKGROUND IMAGE */}
                                 <img
@@ -74,10 +74,10 @@ function Services() {
                                 />
 
                                 {/* DARK OVERLAY */}
-                                <div className="absolute inset-0 bg-gradient-to-t from-[#101B17] via-[#101B17]/60 to-[#101B17]/20 group-hover:from-[#101B17]/95 transition-all duration-300" />
+                                <div className="absolute inset-0 bg-linear-to-t from-[#101B17] via-[#101B17]/60 to-[#101B17]/20 group-hover:from-[#101B17]/95 transition-all duration-300" />
 
                                 {/* CARD CONTENT */}
-                                <div className="relative z-10 h-full min-h-[420px] p-7 flex flex-col justify-between border border-white/20">
+                                <div className="relative z-10 h-full min-h-105 p-7 flex flex-col justify-between border border-white/20">
 
                                     <div className="flex justify-between items-center">
                                         <span className="text-[#D6A17D] text-sm font-medium">

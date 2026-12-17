@@ -44,7 +44,7 @@ function Contact() {
                             </h3>
 
                             <p className="text-gray-600 text-sm mt-2">
-                                336 Kure Patumaga, Panadura 12500, Sri Lanka
+                                336 Kure Lane, Panadura 12500, Sri Lanka
                             </p>
                         </div>
                     </div>

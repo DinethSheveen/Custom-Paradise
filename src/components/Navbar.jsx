@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import { Menu, X, ArrowUpRight } from "lucide-react";
+import Logo from "./Logo";
 
 const navLinks = [
     ["Home", "#home"],
@@ -14,40 +15,38 @@ function Navbar() {
     const [menuOpen, setMenuOpen] = useState(false);
 
     return (
-        <header className="fixed top-0 left-0 w-full z-50 bg-[#F7F7F3]/95 backdrop-blur-md border-b border-[#183D32]/10">
+        <header className="fixed top-0 left-0 w-full z-50 bg-[#101114]/95 backdrop-blur-md border-b border-white/10">
             <div className="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
 
-                <a href="/" className="flex flex-col">
-                    <span className="text-xl font-bold tracking-tight text-[#183D32]">
-                        CUSTOM PARADISE<span className="text-[#B66B42]">.</span>
-                    </span>
-                    <span className="text-[9px] tracking-[0.3em] text-gray-500">
-                        PANADURA · SRI LANKA
-                    </span>
-                </a>
+                {/* Logo */}
+                <Logo />
+                
 
+                {/* Desktop Navigation */}
                 <nav className="hidden md:flex items-center gap-9">
                     {navLinks.map(([label, link]) => (
                         <a
                             key={label}
                             href={link}
-                            className="text-sm font-medium text-[#183D32] hover:text-[#B66B42] transition-colors"
+                            className="text-sm font-medium text-white/80 hover:text-[#C52A38] transition-colors"
                         >
                             {label}
                         </a>
                     ))}
                 </nav>
 
+                {/* Desktop Contact Button */}
                 <a
                     href="#contact"
-                    className="hidden md:flex items-center gap-2 bg-[#183D32] text-white px-5 py-3 text-sm hover:bg-[#B66B42] transition-colors"
+                    className="hidden md:flex items-center gap-2 bg-[#C52A38] text-white px-5 py-3 text-sm font-semibold hover:bg-[#A91F2D] transition-colors"
                 >
                     Get in Touch <ArrowUpRight size={16} />
                 </a>
 
+                {/* Mobile Menu Button */}
                 <button
                     onClick={() => setMenuOpen(!menuOpen)}
-                    className="md:hidden text-[#183D32]"
+                    className="md:hidden text-white"
                     aria-label="Toggle navigation"
                     aria-expanded={menuOpen}
                 >
@@ -55,18 +54,27 @@ function Navbar() {
                 </button>
             </div>
 
+            {/* Mobile Navigation */}
             {menuOpen && (
-                <nav className="md:hidden bg-[#F7F7F3] border-t border-gray-200 px-6 py-5 flex flex-col gap-5">
+                <nav className="md:hidden bg-[#101114] border-t border-white/10 px-6 py-5 flex flex-col gap-5">
                     {navLinks.map(([label, link]) => (
                         <a
                             key={label}
                             href={link}
                             onClick={() => setMenuOpen(false)}
-                            className="text-sm font-medium text-[#183D32]"
+                            className="text-sm font-medium text-white/80 hover:text-[#C52A38] transition-colors"
                         >
                             {label}
                         </a>
                     ))}
+
+                    <a
+                        href="#contact"
+                        onClick={() => setMenuOpen(false)}
+                        className="flex items-center justify-center gap-2 bg-[#C52A38] text-white px-5 py-3 text-sm font-semibold"
+                    >
+                        Get in Touch <ArrowUpRight size={16} />
+                    </a>
                 </nav>
             )}
         </header>

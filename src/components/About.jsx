@@ -18,15 +18,20 @@ function About() {
                     </h2>
 
                     <p className="mt-7 text-gray-600 leading-8">
-                        Custom Paradise is a motorcycle repair business
-                        based in Panadura, Sri Lanka. We aim to provide
-                        dependable motorcycle services with a focus on
-                        quality workmanship and customer satisfaction.
+                        Custom Paradise is a motorcycle service and repair
+                        business based in Panadura, Sri Lanka. We focus on
+                        keeping motorcycles in excellent condition through
+                        reliable maintenance, professional servicing and
+                        quality repair solutions.
                     </p>
 
                     <p className="mt-4 text-gray-600 leading-8">
-                        Learn more about our business, our services and
-                        the work we carry out.
+                        From routine maintenance and servicing to sourcing
+                        essential spare parts and components, we aim to help
+                        riders keep their motorcycles running smoothly,
+                        safely and reliably. Whether your bike needs regular
+                        attention or a replacement part, Custom Paradise is
+                        here to help.
                     </p>
 
                     <a
@@ -39,8 +44,8 @@ function About() {
 
                 <div className="relative">
                     <img
-                        src="/SENARO.jpeg"
-                        alt="Motorcycle"
+                        src="/Hero.jpeg"
+                        alt="Motorcycle at Custom Paradise"
                         className="w-full h-105 object-cover"
                     />
 
